@@ -78,5 +78,18 @@ const findEvenNumbers = (arr) => {
     return evenNumbers;
 };
 
-console.log(findEvenNumbers([1, 2, 3, 4, 5,100, 6]));
+// console.log(findEvenNumbers([1, 2, 3, 4, 5,100, 6]));
 
+
+
+
+function factorial(n) {
+  var result = 1;
+  for (var i = 1; i <= n; i++) {
+    result = result * i;
+  }
+  return result;
+}
+
+
+console.log(factorial(4));
